@@ -1,0 +1,1 @@
+{ "name": "prompted-min-bin", "owner": { "name": "Prompted" }, "plugins": [ { "name": "min", "description": "Minimal test plugin (bin)", "version": "0.0.1", "source": "./plugins/min" } ] }
